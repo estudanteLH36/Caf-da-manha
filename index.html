@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café da Manhã na Igreja</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8f4e9;
+            color: #333;
+        }
+        
+        .food-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        #registrationForm {
+            transition: all 0.3s ease;
+        }
+        
+        .input-error {
+            border-color: #ef4444;
+        }
+        
+        .error-message {
+            color: #ef4444;
+            font-size: 0.875rem;
+            margin-top: 0.25rem;
+        }
+        
+        footer {
+            background-color: #3a3a3a;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <!-- Header Section -->
+    <header class="bg-gradient-to-r from-amber-700 to-amber-500 text-white shadow-lg">
+        <div class="container mx-auto px-4 py-8 md:py-12 text-center">
+            <div class="max-w-4xl mx-auto">
+                <div class="flex justify-center mb-6">
+                </div>
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Café da Manhã </h1>
+                <p class="text-xl md:text-2xl mb-6">Uma manhã abençoada de comunhão e refeição compartilhada</p>
+                <div class="bg-white text-amber-800 inline-block px-6 py-3 rounded-full font-semibold shadow-md">
+                    <p class="text-lg">Domingo, 25 de Junho | 8h às 10h</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-12">
+        <!-- Food Menu Section -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 text-center text-amber-800">Cardápio do Café da Manhã</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Fruits -->
+                <div class="food-card bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-4 text-amber-700">Frutas Frescas</h3>
+                        <ul class="space-y-2">
+                            <li class="flex items-start">
+                                <span class="text-amber-500 mr-2">•</span>
+                                <span>Mamão</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-amber-500 mr-2">•</span>
+                                <span>Melancia</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-amber-500 mr-2">•</span>
+                                <span>Banana</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-amber-500 mr-2">•</span>
+                                <span>Maçã</span>
+
+                             <li class="flex items-start">
+                                <span class="text-amber-500 mr-2">•</span>
+                                <span>MELAO</span>
+                            </li></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Breads -->
+                <div class="food-card bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-4 text-amber-700">Pães e Assados</h3>
+                        <ul class="space-y-2">
+                            <li class="flex items-start">
+                                <span class="text-amber-500 mr-2">•</span>
+                                <span>Pão caseiro</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-amber-500 mr-2">•</span>
+                                <span>Croissant</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-amber-500 mr-2">•</span>
+                                <span>Bolo de fubá</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-amber-500 mr-2">•</span>
+                                <span>Pão de queijo</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Drinks -->
+                <div class="food-card bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-4 text-amber-700">Bebidas</h3>
+                        <ul class="space-y-2">
+                            <li class="flex items-start">
+                                <span class="text-amber-500 mr-2">•</span>
+                                <span>Café</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-amber-500 mr-2">•</span>
+                                <span>Leite</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-amber-500 mr-2">•</span>
+                                <span>Suco natural</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-amber-500 mr-2">•</span>
+                                <span>Chá</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Other -->
+                <div class="food-card bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-4 text-amber-700">Outros Itens</h3>
+                        <ul class="space-y-2">
+                            <li class="flex items-start">
+                                <span class="text-amber-500 mr-2">•</span>
+                                <span>Ovos mexidos</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-amber-500 mr-2">•</span>
+                                <span>Queijo</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-amber-500 mr-2">•</span>
+                                <span>Presunto</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-amber-500 mr-2">•</span>
+                                <span>Geleias caseiras</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Registration Section -->
+        <section class="max-w-2xl mx-auto bg-white rounded-xl shadow-lg p-8" id="registrationForm">
+            <h2 class="text-3xl font-bold mb-6 text-center text-amber-800">Inscrição para o Café da Manhã</h2>
+            <p class="text-gray-600 mb-8 text-center">Inscreva-se para participar deste momento especial de comunhão</p>
+            
+            <form id="registerForm" class="space-y-6">
+                <div>
+                    <label for="name" class="block text-gray-700 font-medium mb-2">Nome Completo *</label>
+                    <input type="text" id="name" name="name" required 
+                        class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 transition-all duration-300">
+                    <div id="nameError" class="error-message hidden">Por favor, insira seu nome completo</div>
+                </div>
+                
+                
+                <div>
+                    <label for="age" class="block text-gray-700 font-medium mb-2">Idade *</label>
+                    <input type="number" id="age" name="age" min="0" required 
+                        class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 transition-all duration-300">
+                    <div id="ageError" class="error-message hidden">Por favor, insira sua idade</div>
+                </div>
+                
+                <div>
+                    <label for="food" class="block text-gray-700 font-medium mb-2">Qual alimento você levará? *</label>
+                    <select id="food" name="food" required 
+                        class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 transition-all duration-300">
+                        <option value="">Selecione uma opção</option>
+                        <option value="fruit">Frutas</option>
+                        <option value="bread">Pães</option>
+                        <option value="drink">Bebidas</option>
+                        <option value="other">Outros itens</option>
+                    </select>
+                    <div id="foodError" class="error-message hidden">Por favor, selecione um alimento</div>
+                </div>
+                
+                <div class="pt-4">
+                    <button type="submit" 
+                        class="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 px-4 rounded-lg transition-all duration-300 shadow-md hover:shadow-lg">
+                        Confirmar Inscrição
+                    </button>
+                </div>
+            </form>
+            
+            <!-- Success Message (hidden by default) -->
+            <div id="successMessage" class="hidden mt-8 p-6 bg-green-50 rounded-lg border border-green-200 text-green-700 text-center">
+                <h3 class="text-xl font-bold mb-2">Inscrição Confirmada!</h3>
+                <p>Obrigado por se inscrever no nosso café da manhã Com comunhão.</p>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <div class="mb-4">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a2439be1-4193-479e-94a5-3deab82647f7.png" alt="Logo da igreja com símbolo religioso em fundo branco" class="mx-auto h-12">
+            </div>
+            <p class="text-gray-300">Cultura da Graça igreja Crista</p>
+            <p class="text-gray-300">Rua Engenheiro Cesar polilo 279</p>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            updateFoodOptions();
+        });
+        // Track food item limits (max 5 people per category for example)
+        const foodLimits = {
+            fruit: { max: 5, current: 0 },
+            bread: { max: 5, current: 0 },
+            drink: { max: 5, current: 0 },
+            other: { max: 5, current: 0 }
+        };
+
+        function updateFoodOptions() {
+            const foodSelect = document.getElementById('food');
+            const currentValue = foodSelect.value;
+            
+            // Clear existing options except first empty option
+            foodSelect.innerHTML = '<option value="">Selecione uma opção</option>';
+            
+            // Add options checking limits
+            for (const [key, food] of Object.entries(foodLimits)) {
+                const option = document.createElement('option');
+                option.value = key;
+                option.textContent = {
+                    fruit: 'Frutas',
+                    bread: 'Pães',
+                    drink: 'Bebidas',
+                    other: 'Outros itens'
+                }[key];
+                
+                if (food.current >= food.max) {
+                    option.disabled = true;
+                    option.textContent += ' (NÃO DISPONIVEL)';
+                }
+                
+                foodSelect.appendChild(option);
+            }
+            
+            // Restore selected value if not disabled
+            if (currentValue && !foodSelect.querySelector(`option[value="${currentValue}"]:disabled`)) {
+                foodSelect.value = currentValue;
+            }
+        }
+
+        document.getElementById('registerForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Reset error states
+            document.getElementById('name').classList.remove('input-error');
+            document.getElementById('age').classList.remove('input-error');
+            document.getElementById('nameError').classList.add('hidden');
+            document.getElementById('ageError').classList.add('hidden');
+            
+            // Validate form
+            let isValid = true;
+            const name = document.getElementById('name').value.trim();
+            const age = document.getElementById('age').value.trim();
+            
+            if (name === '') {
+                document.getElementById('name').classList.add('input-error');
+                document.getElementById('nameError').classList.remove('hidden');
+                isValid = false;
+            }
+            
+            
+            if (age === '' || isNaN(age) || parseInt(age) <= 0) {
+                document.getElementById('age').classList.add('input-error');
+                document.getElementById('ageError').classList.remove('hidden');
+                isValid = false;
+            }
+            
+            // If valid, show success message
+            if (isValid) {
+                document.getElementById('registerForm').classList.add('hidden');
+                document.getElementById('successMessage').classList.remove('hidden');
+                
+                // Here you would typically send the data to a server
+                console.log('Registration submitted:', { name, phone, age });
+            }
+        });
+        
+            let value = e.target.value.replace(/\D/g, '');
+            if (value.length > 2) {
+                value = `(${value.substring(0,2)}) ${value.substring(2)}`;
+                if (value.length > 6 && value.length <= 10) {
+                    value = `${value.substring(0,7)}-${value.substring(7)}`;
+                } else if (value.length > 10) {
+                    value = `${value.substring(0,8)}-${value.substring(8,12)}`;
+                }
+            }
+            e.target.value = value;
+    </script>
+</body>
+</html>
+
